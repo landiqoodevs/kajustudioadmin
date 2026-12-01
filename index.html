@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Sign in | studiocajue admin</title><link rel="icon" type="image/webp" href="assets/images/logo.webp">
+<link rel="stylesheet" href="css/base.css"><link rel="stylesheet" href="css/login.css"><link rel="stylesheet" href="css/responsive.css"></head>
+<body class="login"><main class="lbox"><img src="assets/images/logo.webp" width="64" height="49" alt=""><h1 class="serif">studiocajue</h1><p class="mut">Owner dashboard</p>
+<p id="msg" class="msg" role="alert" aria-live="polite"></p>
+<form id="login" novalidate><label>Email<input id="email" type="email" autocomplete="username" required></label>
+<label>Password<span class="pw"><input id="password" type="password" autocomplete="current-password" required><button type="button" id="toggle" class="link" aria-pressed="false">Show</button></span></label>
+<button class="btn" type="submit">Sign in</button><button type="button" class="link" id="forgot">Forgot password?</button></form>
+<form id="reset" hidden novalidate><label>Your account email<input id="remail" type="email" autocomplete="email" required></label><button class="btn" type="submit">Send reset link</button><button type="button" class="link" id="back">Back to sign in</button></form>
+<form id="newpw" hidden novalidate><label>New password<input id="np" type="password" autocomplete="new-password" minlength="8" required></label><button class="btn" type="submit">Save new password</button></form>
+</main><script type="module" src="js/login.js"></script></body></html>

@@ -1,0 +1,23 @@
+body:not(.login):not(.pending){display:grid;grid-template-columns:250px 1fr;min-height:100vh}
+.side{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:22px;padding:28px 20px;background:var(--paper);border-right:1px solid var(--line)}
+.brand b{font-size:1.5rem}.brand small{letter-spacing:.14em;text-transform:uppercase;font-size:.7rem}
+.side nav{display:grid;gap:4px}.side nav a{padding:10px 14px;border-radius:10px;text-decoration:none;color:var(--taupe)}.side nav a:hover{background:var(--ivory);color:var(--ink)}.side nav a[aria-current=page]{background:var(--beige);color:var(--ink);font-weight:500;box-shadow:inset 3px 0 var(--bronze)}
+.foot{margin-top:auto;display:grid;gap:10px;font-size:.9rem}.foot a{color:var(--taupe)}.foot small{overflow:hidden;text-overflow:ellipsis}
+.top,.scrim{display:none}main{padding:36px clamp(18px,4vw,48px) 80px;min-width:0;max-width:1180px;width:100%}main:focus{outline:0}
+.ph{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:26px}.ph p{margin:6px 0 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:34px}.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}
+.stat span{display:block;color:var(--taupe);font-size:.88rem}.stat b{font-size:2.2rem;line-height:1.2}
+.qa{margin-bottom:34px}.qa h2,section>h2{margin-bottom:14px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}.bar input,.bar select{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper)}.bar input{flex:1 1 220px}
+.rows{display:grid;gap:10px}.row-item,.mini{display:grid;grid-template-columns:48px minmax(0,1fr) auto auto;gap:16px;align-items:center;padding:12px 16px;background:var(--paper);border:1px solid var(--line);border-radius:14px;text-decoration:none}
+.row-item.prod{grid-template-columns:48px minmax(0,1.5fr) auto auto auto}.row-item b,.mini b{display:block;overflow:hidden;text-overflow:ellipsis}
+.th{width:48px;height:60px;border-radius:8px;background:var(--beige);overflow:hidden;display:grid;place-items:center;font-size:.62rem;text-transform:uppercase;color:var(--taupe);text-align:center}.th img{width:100%;height:100%;object-fit:cover}
+.mini{grid-template-columns:48px minmax(0,1fr) auto}.mini:hover,.row-item:hover{border-color:var(--bronze)}
+.price s{color:var(--taupe);margin-right:6px}.acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.more{position:relative}.more summary{list-style:none}.more summary::-webkit-details-marker{display:none}.menu{position:absolute;right:0;top:100%;z-index:20;min-width:170px;margin-top:4px;padding:6px;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.12)}
+.menu button{display:block;width:100%;text-align:left;background:none;border:0;padding:10px 12px;border-radius:8px}.menu button:hover{background:var(--ivory)}
+.empty{text-align:center;padding:60px 20px;border:1px dashed var(--line);border-radius:18px;background:var(--paper)}.empty p{color:var(--taupe)}.pager{display:flex;justify-content:center;gap:16px;align-items:center;margin-top:22px}
+.form{max-width:560px;padding:28px}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pp{margin:-6px 0 14px;font-size:.9rem;color:var(--taupe)}
+.imgs{display:grid;gap:12px;margin-top:12px}.img{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}.img>img{width:72px;height:90px;object-fit:cover;border-radius:8px}.img input[data-alt]{width:100%;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:8px;margin-bottom:8px}
+.checks{max-height:200px;overflow:auto;margin:8px 0}.pv{max-width:160px;border-radius:12px;margin:-6px 0 14px}
+.ann{padding:12px 16px;border-radius:12px;background:var(--ink);color:var(--ivory);font-size:.92rem;margin-bottom:12px}.ann[data-type=sale]{background:#7a2a3c}.ann[data-type=launch]{background:#5b4a2a}.ann u{color:#e0c48a;margin-left:8px}

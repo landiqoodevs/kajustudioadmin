@@ -1,0 +1,4 @@
+body.login{display:grid;place-items:center;min-height:100vh;padding:20px}
+.lbox{width:min(400px,100%);background:var(--paper);border:1px solid var(--line);border-radius:28px 28px 28px 70px;padding:40px 32px;text-align:center;box-shadow:0 20px 60px rgba(60,40,20,.08)}
+.lbox img{margin:0 auto 10px}.lbox form{text-align:left;margin-top:12px}.lbox .btn{width:100%}.lbox .link{display:block;margin:12px auto 0}
+.pw{position:relative;display:block}.pw input{padding-right:64px!important}.pw .link{position:absolute;right:12px;top:50%;transform:translateY(-50%);margin:0;margin-top:3px}

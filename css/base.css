@@ -1,0 +1,25 @@
+:root{--ivory:#faf7f2;--paper:#fff;--ink:#1f1b18;--taupe:#7d7064;--beige:#ece4d8;--line:#ddd4c6;--bronze:#a98249;--danger:#9b2c2c;--ok:#3d6b4f;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--ivory)}body{margin:0;background:var(--ivory);color:var(--ink);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body.pending{visibility:hidden}img{max-width:100%;display:block}a{color:inherit}
+h1,h2,h3,.serif{font-family:var(--serif);font-weight:500;margin:0;line-height:1.15}h1{font-size:clamp(28px,4vw,40px)}h2{font-size:1.4rem}h3{font-size:1.1rem}
+.mut,small{color:var(--taupe)}small{display:block;font-size:.82rem}code{background:var(--beige);padding:1px 6px;border-radius:5px}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:2px}.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;z-index:300;background:var(--ink);color:#fff;padding:8px 14px}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 22px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--ivory);text-decoration:none;font-weight:500;transition:background .2s,opacity .2s}
+.btn:hover{background:#3a332d}.btn:disabled{opacity:.5;cursor:not-allowed}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.btn.ghost:hover{border-color:var(--ink);background:var(--paper)}
+.btn.sm{min-height:36px;padding:0 14px;font-size:.88rem}.btn.danger{background:var(--danger);border-color:var(--danger)}.danger-t{color:var(--danger)!important}
+.link{background:none;border:0;padding:0;color:var(--taupe);text-decoration:underline;text-underline-offset:3px;min-height:36px}
+label{display:block;font-size:.9rem;font-weight:500;margin:0 0 16px}label input:not([type=checkbox]):not([type=radio]):not([type=file]),label select,label textarea{display:block;width:100%;margin-top:6px;min-height:44px;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper);font-weight:400}
+textarea{resize:vertical}.chk{display:flex;align-items:center;gap:10px;font-weight:400;margin:6px 0}.chk input{width:18px;height:18px;accent-color:var(--bronze)}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 16px}legend{padding:0 8px;font-weight:500;font-size:.9rem}
+.msg{min-height:1.4em;margin:8px 0;font-size:.92rem}.msg.err,.bad,.err-note{color:var(--danger)}.msg.ok{color:var(--ok)}
+.badge{display:inline-block;padding:2px 10px;border-radius:99px;font-size:.76rem;text-transform:capitalize;background:var(--beige);color:var(--taupe);border:1px solid var(--line)}
+.badge.published,.badge.available{background:#e6f0e9;color:var(--ok);border-color:#cfe2d5}.badge.sold_out,.badge.expired{background:#f6e4e4;color:var(--danger);border-color:#ecc9c9}.badge.unpublished{background:#f3ecd9;color:#7a5d1a}
+#toasts{position:fixed;right:16px;bottom:16px;z-index:500;display:grid;gap:8px;max-width:min(380px,calc(100vw - 32px))}.toast{padding:12px 16px;border-radius:12px;background:var(--ink);color:#fff;box-shadow:0 8px 30px rgba(0,0,0,.2)}.toast.err{background:var(--danger)}
+dialog{border:0;padding:0;color:var(--ink)}dialog::backdrop{background:rgba(31,27,24,.5)}
+.modal{width:min(440px,calc(100% - 32px));border-radius:20px;padding:26px;background:var(--paper)}.modal p{color:var(--taupe)}.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.row.end{justify-content:flex-end;margin-top:12px}
+.drawer{position:fixed;inset:0 0 0 auto;margin:0;width:min(560px,100%);max-width:none;height:100%;max-height:none;background:var(--ivory);box-shadow:-20px 0 60px rgba(0,0,0,.15)}.drawer[open]{display:flex;flex-direction:column}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;border-bottom:1px solid var(--line);background:var(--paper)}.db{flex:1;overflow:auto;padding:22px}
+.setup-note{max-width:520px;margin:20vh auto;padding:24px;text-align:center}
